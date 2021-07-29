@@ -10,7 +10,10 @@
 
 기능단위로 브랜치를 생성한다. <br>
 브랜치명은 아래와 같은 규칙을 따른다.<br>
-<br>
+`커밋타입 / 기능 / 이슈번호` <br>
+ex.<br>
+feature/product_page/3<br>
+refactor/filter/6<br>
 
 
 ### 브랜치 계층 구조
