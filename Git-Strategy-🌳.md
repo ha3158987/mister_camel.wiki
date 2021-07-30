@@ -47,4 +47,4 @@ master > develop > feat/MainPageUI <br>
 ex. `fix: 글로벌 스타일 리팩토링 (#1)`
 
 * 본문은 **영어 + 한글 작성**으로 통일한다. <br>
-ex. `style: 카드 컴포넌트 구현 (#2)`
+ex. `style: 카드 UI구현 (#2)`
