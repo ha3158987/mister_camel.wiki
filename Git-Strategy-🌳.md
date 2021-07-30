@@ -44,7 +44,7 @@ master > develop > feat/MainPageUI <br>
 |UI 스타일링|style:|
 
 * 커밋 메세지는 `커밋타입: 본문 (이슈번호)` 의 형식으로 작성한다. <br>
-ex. `fix: change project structure to container-presentational pattern (#1)`
+ex. `fix: 글로벌 스타일 리팩토링 (#1)`
 
-* 본문은 **영어작성**으로 통일한다. <br>
-ex. `style: add card style (#2)`
+* 본문은 **영어 + 한글 작성**으로 통일한다. <br>
+ex. `style: 카드 컴포넌트 구현 (#2)`
